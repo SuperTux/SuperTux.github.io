@@ -29,4 +29,4 @@ We are thankful of our community for the continued support and major contributio
 
 For a more in-depth look into the major developments made this year, check out our annual Development Summary video:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/r3p0ohjspts" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/R3p0OHjSpTs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
